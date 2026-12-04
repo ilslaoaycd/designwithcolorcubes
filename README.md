@@ -42,6 +42,7 @@ Color Cubes were made by the Embossing Company of Albany, New York. Each cube ha
 | `docs/licensing.md` | Which licenses to use, and why (a recommendation waiting for Isaac) |
 | `docs/public-resources.md` | Opening this repository and publishing the working files in a resources repository |
 | `docs/TODO.md` | Work asked for but not started |
+| `docs/feedback.md` | What people said after the launch posts (Reddit, Facebook): requests, ideas and who it's for |
 
 ## Using the tray code library
 
