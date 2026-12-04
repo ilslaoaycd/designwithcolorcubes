@@ -274,7 +274,16 @@ blockquote.letter footer { font-weight: 700; font-size: 1.2rem; color: var(--red
 .needs p { font-size: 1rem; color: var(--ink-soft); margin: 0 0 10px; }
 .needs .need-main { font-size: 1.2rem; line-height: 1.45; color: var(--ink); }
 .needs b { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.chooser .actions { margin-top: 24px; }
+/* The way on to step 2: right under the bed size, bright, and saying where it goes. */
+.chooser .next-step { align-items: center; gap: 10px 18px; margin-top: 20px; }
+.chooser .next-step .btn { min-height: 58px; padding: 0 28px; font-size: 1.15rem; }
+.next-step .arrow { font-size: 1.3em; line-height: 1; transition: transform 120ms ease; }
+.next-step .btn:hover .arrow { transform: translateX(3px); }
+.next-hint { flex: 1 1 14rem; margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+.needs-more { margin-top: 26px; }
+.needs-more p { font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 10px; }
+.print-steps a { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .next-step .arrow { transition: none; } }
 .tray-figure { margin: 0; }
 .tray-svg svg { display: block; width: 100%; height: auto; max-height: 560px; }
 .tray-svg .lid-line { fill: none; stroke: var(--ink-soft); stroke-width: 0.8; stroke-dasharray: 3 2.5; }

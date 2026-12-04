@@ -1,6 +1,6 @@
 # Feedback from the launch
 
-What people said after the launch posts, collected on 2026-12-04 from Isaac's screenshots. Commenters aren't named here: this repository is public. Ideas that turn into work move to `docs/TODO.md`.
+What people said after the launch posts, collected on 2026-12-04 from Isaac's screenshots. Commenters aren't named here: this repository is public. Ideas that turn into work move to `docs/TODO.md`. The requests are listed for contributors under Wanted on the Contribute page (`site/contribute/#wanted`).
 
 ## Where it was posted
 
@@ -54,7 +54,9 @@ One cube as a fidget clicker or keychain, as a memory gift for someone who wants
 
 ### 7. The site: "Next: the box" wasn't seen as the next step
 
-One visitor didn't realize the "Next: the box" button under "Print a set" on the home page was where to click next. They worked it out eventually. (r/quilting) The button is `#set-next` in `site/index.html`.
+One visitor didn't realize the "Next: the box" button under "Print a set" on the home page was where to click next. They worked it out eventually. (r/quilting)
+
+Done 2026-12-04: the button is now yellow, reads "Next: design the box →", sits right under the bed size (the purge tower details moved below it), says "Step 2 of 3", and "2. The box" in the step line is a link too.
 
 ## Who it's for (uses people brought up)
 
@@ -74,7 +76,7 @@ One visitor didn't realize the "Next: the box" button under "Print a set" on the
 ## Suggested next steps
 
 1. Look into the click-on faces or a fold-flat cube (idea 1). This is the most-asked change, and Isaac already wanted it.
-2. Make "Next: the box" more noticeable (idea 7). This is a small change to the site.
+2. ~~Make "Next: the box" more noticeable (idea 7).~~ Done.
 3. Add a color-blind texture option, first in the designer and later on the cubes (idea 2).
 4. Add a "Printing sets for others" section to the Contribute page (idea 6), and a call for a quilting chart (idea 4).
 5. Repost to r/quilting following that subreddit's rules, or message the moderators first, because the quilting audience was the most enthusiastic.

@@ -20,7 +20,7 @@ Each cube has six faces: solid red, white, blue and yellow, plus two faces split
 | https://designwithcolorcubes.org/patterns/ | 841 ready-made designs for trays from 2 × 2 to 10 × 10, best first, filtered by size (`?size=7x7`, or `?size=lid` for the twelve from the 1930s lid), colors (`?colors=rw`, `by` or `mixed`) and name (`?q=heart`). Each opens in the designer, downloads as a printable PDF, or prints; `/patterns/#{id}` (an id from patterns.json) opens one design's larger view |
 | https://designwithcolorcubes.org/downloads/ | Files: every download on its own with a thumbnail (print files, pattern sheets and designs, renders, faces, the 3D cube, scans), and Download all per section |
 | https://designwithcolorcubes.org/history/ | A brief history of the toy, with sources: Truchet's split tiles (1704), Froebel's kindergarten blocks, the Embossing Company of Albany, and the Kohs Block Design Test (1920), first published with the toy's cubes and still part of the Wechsler IQ scales. The same notes as Markdown: https://designwithcolorcubes.org/history/color-cubes-history.md |
-| https://designwithcolorcubes.org/contribute/ | How to help: share a design, send a photo of a print, report a problem, improve the code or add a model, and the licenses contributions go out under |
+| https://designwithcolorcubes.org/contribute/ | How to help: share a design, send a photo of a print, report a problem, improve the code or add a model, what's wanted (single-color cubes, shapes for color-blind players, frames and more), and the licenses contributions go out under |
 | https://designwithcolorcubes.org/sitemap.xml | The indexable pages |
 
 ## Making a design and linking to it

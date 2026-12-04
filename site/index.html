@@ -179,7 +179,7 @@
 
   <section class="section print" id="print">
     <h2>Print a set</h2>
-    <p class="print-steps"><b>1. How many cubes</b> <span aria-hidden="true">→</span> 2. The box <span aria-hidden="true">→</span> 3. Colors and files</p>
+    <p class="print-steps"><b>1. How many cubes</b> <span aria-hidden="true">→</span> <a id="step-box" href="/box/7x7?set=1">2. The box</a> <span aria-hidden="true">→</span> 3. Colors and files</p>
 
     <div class="chooser" id="chooser">
       <div class="chooser-text">
@@ -192,9 +192,11 @@
         <label class="any-shape"><input type="checkbox" id="any-shape"> Make a set that isn’t square</label>
         <p class="square-note" id="square-note">The 1930s sets came in 4 × 4, 7 × 7 and 9 × 9. Square sets are easiest to design for, but any shape from 2 to 10 cubes a side works.</p>
         <div class="needs" id="needs" aria-live="polite"></div>
-        <div class="actions">
-          <a class="btn" id="set-next" href="/box/7x7?set=1">Next: the box</a>
+        <div class="actions next-step">
+          <a class="btn yellow" id="set-next" href="/box/7x7?set=1">Next: design the box <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="next-hint">Step 2 of 3: the lid’s artwork and the tray. Then the colors and the files.</p>
         </div>
+        <div class="needs-more" id="needs-more"></div>
       </div>
       <figure class="tray-figure">
         <div class="tray-svg" id="tray-svg"></div>

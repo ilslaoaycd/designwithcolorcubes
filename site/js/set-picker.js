@@ -85,12 +85,15 @@ function render() {
     ? "The 1930s sets came in 4 × 4, 7 × 7 and 9 × 9. Square sets are easiest to design for, but any shape from 2 to 10 cubes a side works."
     : `${cols === 8 ? "An" : "A"} ${cols} × ${rows} set works too, with a box to match. Square sets have more ready-made designs, so they're the easier start.`;
   $("needs").innerHTML = `
-    <p class="need-main">${n} cubes need a printer bed of at least <b>${b.four[0]} × ${b.four[1]} mm</b>${fits ? `: a ${fits} mm bed or bigger.` : `, bigger than most printers have. Try a smaller set.`}</p>
+    <p class="need-main">${n} cubes need a printer bed of at least <b>${b.four[0]} × ${b.four[1]} mm</b>${fits ? `: a ${fits} mm bed or bigger.` : `, bigger than most printers have. Try a smaller set.`}</p>`;
+  // The details go under the Next button, so the button sits right after the headline.
+  $("needs-more").innerHTML = `
     <p>That leaves room beside the lid for the tower a printer with one nozzle purges into between colors, with the slicer’s purge tower set to 35 mm wide (the prime tower in Bambu Studio, OrcaSlicer and Cura; the wipe tower in PrusaSlicer). Some slicers start at 60 mm, which won’t fit. A printer with a nozzle for each color, or the lid in one color, needs ${b.one[0]} × ${b.one[1]} mm.</p>
     <p>The lid is the biggest piece at ${mm(l.w)} × ${mm(l.h)} × ${mm(l.height)} mm, the tray ${mm(t.w)} × ${mm(t.h)} × ${TRAY.height} mm, and the cubes fit on ${plates.count} plate${plates.count === 1 ? "" : "s"}. Allow about ${Math.round((n * GRAMS_PER_CUBE) / 10) * 10} g of filament for the cubes and ${hours} hours of printing in all.</p>`;
   $("tray-svg").innerHTML = traySVG(cols, rows, featured(cols, rows));
   $("tray-cap").textContent = `${n} cubes in their tray, inside the outline of the lid. Drawn to scale.`;
   $("set-next").href = `/box/${cols}x${rows}?set=1`;
+  $("step-box").href = $("set-next").href;
   try { localStorage.setItem(KEY, JSON.stringify(set)); } catch (e) { /* ignore */ }
 }
 
