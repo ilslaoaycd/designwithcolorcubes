@@ -15,3 +15,6 @@
 /box /box/ 301
 /print /print/ 301
 /history /history/ 301
+
+# Some browsers and bots ask for /favicon.png without reading the page's icon links.
+/favicon.png /favicon-96x96.png 301
