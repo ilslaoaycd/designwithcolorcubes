@@ -1,36 +1,75 @@
-# Contests and featuring
+# Hosting a Color Cubes contest
 
-Where Color Cubes could be entered or featured, researched on 2026-12-04. **[V]** means confirmed on the platform's own page or a dated official post. **[S]** means seen only in search snippets or on makerstats.io. Check the live page before relying on an [S] item. MakerWorld, Printables, Thingiverse and Cults3D block automated reading, so most of their entries are [S].
+How to get a design contest run around Color Cubes, where people enter by designing cubes, trays, frames, lids or patterns. Researched on 2026-12-04. **[V]** means confirmed on an official page or document. **[S]** means seen only in search snippets or secondary sources, so check it before relying on it.
 
-## Open now, best fit first
+## Where an individual can host one
 
-| Contest | Closes | Why it fits | Catch |
-|---|---|---|---|
-| [Snapmaker Space: A Season of Colorful Creations](https://space.snapmaker.com/en/contest/6) [V] | **Dec 15, 12:00 UTC** | Multicolor holiday prints: "holiday toys" and "practical gift items". "New or previously shared works are both fine" | Should print well on the U1 (4 toolheads). Upload the 3MF to Snapmaker Space and press Join Now |
-| [Printables: Winter Holidays Decorations 2026](https://www.printables.com/contest/535-winter-holidays-decorations-2026) [S] | Dec 24, 23:59 UTC | The brief names gift boxes. Uploads from Oct 1, 2026 count, and Color Cubes isn't on Printables yet. Renders are accepted. CC BY 4.0 is fine. First prize is a CORE One L+ | A new Printables listing, entered with the Compete button. It must stay up for a year |
-| [MakerWorld: Printmas 2026 Design Contest](https://makerworld.com/en/contests/173) [S] | Dec 11 | Holiday | Models published before the contest are ineligible, so the existing listing can't enter. Only a new model would qualify, such as a holiday gift-box variant |
-| [MakerWorld: #MWPrintmas2026 showcase](https://makerworld.com/en/community/post/1933342) [S] | Dec 20 | A photo post of a Christmas print; 10 random $50 winners | Needs a real photo |
-| [Thingiverse challenges](https://www.thingiverse.com/challenges): Winter Party (tag `WinterPartyChallenge`) and New Year 2027 [S] | Dec 18 / Dec 23 | The existing listing may count with the tag added, since challenges usually accept uploads after Jan 1, 2026 | Loose fit for the theme, and usually needs a photo of a finished print |
-| [Creality Cloud: 2026 Christmas Design Contest](https://www.crealitycloud.com/contest/2026Christmas) [S] | Jan 7, 2027 | Holiday; credits as prizes | Asks for an "original new model" |
-| [Instructables: Anything Goes](https://www.instructables.com/contest/upcoming/) [S] | Dec 7 – Feb 1 | A write-up on how the toy was rebuilt, plus the box generator | Must be a new Instructable published during the contest, with your own photos |
+### MakerWorld: Hosted by Creator (best fit)
 
-Not usable: the [Cults3D Christmas contest](https://cults3d.com/en/contests/christmas-stl-files) (#CULTSXMAS, until Jan 15) requires models that are exclusive to Cults. The MakerWorld Exclusive Model Program, the only MakerWorld points that can be cashed out, also requires exclusivity and replaces CC BY with its own license.
+MakerWorld runs creator-hosted contests alongside its own. The existing MakerWorld listing would be the base model to remix.
 
-## Things to know
+- **Apply:** fill in the official template and email it to **creators@makerworld.com**. The subject line must be "MW ID + Application for Creator-Hosted Contest". MakerWorld says it replies within 5 business days. [V] [Guidelines doc](https://docs.google.com/document/d/1netHhm1xVdSr_PIqmzOsyZGqbjgBaSCGNreSZ_lHoy4), linked from the [Bambu forum](https://forum.bambulab.com/t/how-to-start-a-contest/260336)
+- **Eligibility:** no minimum level or follower count is stated. Applications are vetted, and some hosts were invited. [V] doc; [S] [forum](https://forum.bambulab.com/t/upcoming-hosted-by-creator-build-knowledge-kit-card-contest/259071)
+- **Prizes:** the host provides and ships them. Hosts usually pay MakerWorld points from their own balance. MakerWorld "may" add merchandise, printers or filament, and has topped up at least one contest. [V] doc; [S] forum
+- **What to send:**
+  - preview, start, end and winner dates
+  - a contest name that includes your MakerWorld ID
+  - content type (3D or 2D) and whether entries are originals or remixes
+  - banners (2880 × 960, plus homepage and app sizes), with no AI images or text
+  - a 200–300 word theme introduction
+  - rewards, rules and judging criteria
 
-- **Photos of real prints.** MakerWorld now requires at least three photos of the actual print from different angles, and gave existing models 30 days to comply. That covers the current listing ([announcement, Nov 19, 2026](https://forum.bambulab.com/t/new-rule-cover-real-photo-no-misleading-cover-30-days-to-comply/263032)) [V]. Creality's incentive program wants two real photos [V]. The photos of the sets printed before the printer was sold (`site/img/`) should count, as long as they show prints from these files.
-- **Re-uploads.** Most contests (MakerWorld, Thingiverse, Creality, Cults) only accept models published during the contest window. Snapmaker Space is the exception right now.
-- **Originality.** A new CAD model of a public-domain toy normally counts as original. Say in the description that the 1930s design is public domain and the model is your own redraw.
-- **AI.** Most platforms bar AI-generated models and AI cover images. The renders here are rendered from the 3D model, not generated.
+  You judge the entries. MakerWorld may pin your preview post for 1–2 weeks. [V] doc
+- **Examples:**
+  - the [Pieksekisten charity contest](https://makerworld.com/en/contests/138): 2,056 models from 1,008 creators [S]
+  - berri3D's kit-card contest [S]
 
-## Featuring, without a contest
+### MyMiniFactory: Competition Builder (self-serve)
 
-- **MakerWorld** Staff Picks are chosen by hand, on originality, complexity and practicality ([guidelines, 2024](https://forum.bambulab.com/t/featured-model-guidelines/52210)) [V].
-- **Snapmaker Space** test-prints the models it features. It favors original work under a license that allows changes, such as CC BY ([guide](https://wiki.snapmaker.com/en/snapmaker_space/featured_model_guide)) [S]. Snapmaker's [Innovation Fund](https://www.snapmaker.com/en/innovation-fund) is for software and tools [V]. The browser tray and lid generator could fit a later round.
-- **Printables** gives Prusameters for uploads and download milestones, but none for exclusive models. A Printables listing would also give PrusaSlicer users a one-click "Open in slicer" button (see `docs/TODO.md`).
+- **How:** Creator Hub → Competitions → Create new competition. You set the dates, prizes and judging criteria, then send it for verification, which takes up to 5 working days. [V] [guide](https://creator.myminifactory.com/how-use-the-myminifactory-competition-builder)
+- **Cost and prizes:** no fee is mentioned. You handle judging and prizes. Small prizes are normal; one contest offered a $35 store credit. [V]
+- **Contact:** creator-relations@myminifactory.com [V]
+- **Catch:** the audience leans toward miniatures and tabletop.
 
-## Suggested order
+## Where it takes a pitch or a sponsor
 
-1. Snapmaker Space, by Dec 15: upload the 4-color 3MF and enter A Season of Colorful Creations.
-2. Printables, by Dec 24: a new listing framed as a holiday gift set with its box, entered in Winter Holidays Decorations 2026. This also covers the Printables to-do.
-3. MakerWorld: add three real print photos to the existing listing before the 30-day deadline (about Dec 19).
+| Platform | How contests happen | Route |
+|---|---|---|
+| Printables (Prusa) | Prusa's own contests, and more and more contests co-sponsored by brands [V] | Pitch brands@printables.com, which is aimed at companies [V]. Works best with a filament sponsor attached |
+| Snapmaker Space | Snapmaker runs them. The beta platform's November post plans "more community challenges" [V] | Pitch info@snapmaker.com. A multicolor toy suits the U1 |
+| Thingiverse | Run by Thingiverse, sometimes with sponsors (PCBWay, Polymaker) [S] | Only the site's Contact us link |
+| Cults3D, Creality Cloud, Thangs | Brand-sponsored, or run by the platform [S] | Partner pages; poor odds without a sponsor |
+
+**Sponsors:** colorFabb has a [collaboration form](https://colorfabb.com/collaboration-sponsorship) and replies within 2 weeks [V]. Polymaker already sponsors Thingiverse challenges [S]. A filament sponsor makes a Printables or Snapmaker pitch much stronger.
+
+## Running it yourself, with no approval needed
+
+Run a **#ColorCubesChallenge** from designwithcolorcubes.org:
+- Give it its own page on the site, with the brief, the dates and a gallery.
+- Collect entries by tag, as remixes of the MakerWorld, Thingiverse and Printables listings. CC BY 4.0 already allows remixes, as long as they credit the original.
+- Announce it on Reddit and Facebook. Ask the subreddit moderators first: the r/quilting post was removed.
+
+This works alongside a platform-hosted contest, too.
+
+## A brief for any of them
+
+- **Theme:** design for Color Cubes, the 1930s pattern toy, now free to print.
+- **Categories,** taken from the Wanted list on the Contribute page:
+  1. Cubes for a printer with one color: click-on faces, fold-flat cubes, or parts that fit without a seam
+  2. Trays, frames and storage: display frames, other shapes, drawers
+  3. Accessible cubes: textures or shapes for color-blind players
+  4. Lid art and patterns
+- **Rules:** your own work, or a remix that credits the original. No AI images. State the license (CC BY 4.0 suggested). A photo of a real print, or a clear render.
+- **Judging:** fit to the theme, printability, originality, photos. Name the judges.
+- **Prizes:** points, a filament sponsor's prize, and a place on the site (a "community" section on the Patterns or Contribute page, and in `community/models/`).
+- **Naming:** use "Color Cubes" only, not the original maker's other brand names.
+
+## Suggested plan
+
+1. **Apply to MakerWorld.** Email creators@makerworld.com with a small points prize pool. Offer winners a place on designwithcolorcubes.org, and ask MakerWorld for prize support. Banners can be made from the site's renders (`site/img/art/`).
+2. **Ask colorFabb, or Polymaker, to sponsor.** With a sponsor, pitch Printables (brands@printables.com) and Snapmaker (info@snapmaker.com) on a co-sponsored contest.
+3. **Announce #ColorCubesChallenge on the site** with the same brief, so entries on any platform count. Mirror it on MyMiniFactory if you want a second platform you can set up yourself.
+
+## If you'd rather enter contests
+
+Open now (Dec 2026): [Snapmaker Space, A Season of Colorful Creations](https://space.snapmaker.com/en/contest/6), until Dec 15, which accepts models already shared elsewhere [V], and [Printables Winter Holidays Decorations](https://www.printables.com/contest/535-winter-holidays-decorations-2026), until Dec 24 [S]. Separately, MakerWorld now requires three photos of a real print on every model, existing ones included, within 30 days of Nov 19 ([announcement](https://forum.bambulab.com/t/new-rule-cover-real-photo-no-misleading-cover-30-days-to-comply/263032)) [V].
