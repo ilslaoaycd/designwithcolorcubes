@@ -43,6 +43,7 @@ Color Cubes were made by the Embossing Company of Albany, New York. Each cube ha
 | `docs/public-resources.md` | Opening this repository and publishing the working files in a resources repository |
 | `docs/TODO.md` | Work asked for but not started |
 | `docs/feedback.md` | What people said after the launch posts (Reddit, Facebook): requests, ideas and who it's for |
+| `docs/contests.md` | Design contests and featuring on Snapmaker Space, Printables, MakerWorld, Thingiverse and others (Dec 2026) |
 
 ## Using the tray code library
 
