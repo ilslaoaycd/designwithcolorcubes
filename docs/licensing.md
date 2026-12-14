@@ -136,7 +136,7 @@ Moving models, artwork and photos to CC BY-SA 4.0 (`https://creativecommons.org/
 - **Read-me text:** `README.md` (Licenses section: also drop "Don't sell them"), `models/README.txt` and `site/files/README.txt` (LICENSE section), `CONTRIBUTING.md`, `community/README.md`.
 - **Pages:** the footer line, the JSON-LD `license` field and any license text in the page body of `site/index.html` (including the line under the print photos), `site/patterns/index.html`, `site/box/index.html` and `site/contribute/index.html`, and of any other page that has the shared footer by then. `site/agents.md` (Licenses and credit; it currently says "not sell them or things made from them").
 - **GitHub forms:** `.github/ISSUE_TEMPLATE/design_idea.yml`, `.github/ISSUE_TEMPLATE/model_submission.yml`, `.github/pull_request_template.md`.
-- **Elsewhere:** the license setting on the MakerWorld and Thingiverse listings.
+- **Elsewhere:** the license setting on the MakerWorld, Snapmaker Space and Thingiverse listings.
 
 For the scans (Public Domain Mark): only the scans of the original set and lid (`artwork/scans/original-*.jpg`, `artwork/scans/cubes/` and the original faces in `site/img/faces/`), not photos of the printed set such as `printed-lid.jpg`. Change the scans zip's `LICENSE.txt` and README (written by `tools/build_scans.py`), the line about scans in `README.md`, and any credit line for the scans on the home page.
 

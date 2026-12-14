@@ -75,7 +75,7 @@ Under https://designwithcolorcubes.org/downloads/:
 | `patterns/designs/{id}.svg` | Every design on its own (ids as in patterns.json) |
 | `printed-kit/`, `printed-scenes/`, `renders/`, `image-kit/`, `scanned-scenes/`, `scans/` | The pictures, one file each; take the paths from downloads.json |
 
-The same models are also on MakerWorld (https://makerworld.com/en/models/2062962-design-with-color-cubes-1930-s-kids-toy-replica) and Thingiverse (https://www.thingiverse.com/thing:7218379).
+The same models are also on MakerWorld (https://makerworld.com/en/models/2062962-design-with-color-cubes-1930-s-kids-toy-replica), Snapmaker Space (https://space.snapmaker.com/en/model/58281-design-with-color-cubes) and Thingiverse (https://www.thingiverse.com/thing:7218379).
 
 ## Licenses and credit
 
